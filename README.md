@@ -486,6 +486,7 @@ The application is not deployed yet. The following services are planned for depl
 ---
 
 ## 12. AI Development Experience – Code0
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/923806f8-eaaa-4a54-b9b8-8e2e6cb171a8" />
 
 Code0, the VS Code AI development extension provided for this assessment, was used to assist with selected development activities throughout the development of CareerTrack.
 
