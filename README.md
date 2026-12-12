@@ -601,3 +601,4 @@ The application aims to make the job search process more organized, transparent,
 **Technology:** MERN Stack
 
 **Repository:** [Github repo link](https://github.com/DeepikaReddy0717/careertrack)
+**Demo video:** [Demo vedio](https://drive.google.com/file/d/1uK1WDDb6_y8N52QSrekG1p-CMJS-dHA2/view?usp=sharing)
